@@ -1,0 +1,3 @@
+# Name and logo
+
+Scarless PDF Editor is developed by Kazuya Ikeda. Bayspair is identified as the founding sponsor. Bayspair's name and logo are used under the intended sponsorship permission and remain Bayspair's property. The AGPL grants software copyright permissions; it does not grant trademark rights beyond those provided by applicable law. Modified distributions must not imply endorsement or affiliation. Nothing here restricts rights granted by the AGPL to the software or its corresponding source, or legally permitted descriptive use of trademarks. Copyright and other notices must be retained as required by applicable licenses.

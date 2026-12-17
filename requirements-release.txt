@@ -1,0 +1,4 @@
+boto3>=1.40,<2
+cryptography>=44,<48
+
+keyring>=25,<27

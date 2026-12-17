@@ -1,0 +1,11 @@
+# Local data and update privacy (v0.4.53)
+
+- PDFs, saved signatures/stamps, fonts, OCR packs and settings are processed and stored locally; the update feature does not upload them. No research-history collection or sponsor recommendation feature is implemented in this version.
+- Windows portable stores settings and templates in UserData next to the executable. Installed Windows/macOS builds retain the existing Bayspair/PDFEditor settings namespace and Bayspair PDF Editor application-data identity for compatibility. The internal identifiers do not indicate ownership. No migration or deletion of existing data is performed.
+- Update checks use HTTPS GET to update.scarlessediting.com; downloads may go to a release host selected in the cryptographically signed manifest. Network providers see ordinary connection metadata (such as IP address). No document paths, account IDs, device IDs, or analytics are attached to requests. Local Windows shell opens may pass PDF paths through a user-only local IPC channel and the local update job to reopen a requested document; no PDF paths are sent to the update server.
+- Background checks can be disabled in Preferences. Skip this version suppresses startup notifications for the selected version only; the badge remains visible and manual checks still work. A newer version is offered again. Installation requires consent. Microsoft Store packaged builds use the Store's update mechanism instead. Missing/unavailable feed or an invalid signature does not interrupt normal startup.
+- Future research interest/history functionality will require a separate opt-in and local data controls; it is not enabled by updating this version.
+
+Developer-only Release Manager stores non-secret profile settings in the selected Config.ini; R2 credentials and an optional signing passphrase are stored in the OS credential store, not in the editor or its update manifest.
+
+Signature camera: the camera is requested only when the user opens the camera capture dialog. Live frames and selected photo are processed locally; no microphone, video recording or network transmission. Registered templates are saved in the local application data folder (or portable UserData).

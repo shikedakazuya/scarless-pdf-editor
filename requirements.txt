@@ -1,0 +1,13 @@
+PySide6>=6.8,<7
+PyMuPDF==1.26.7
+fonttools>=4.58,<5
+pypdf==5.9.0
+
+cryptography>=44,<48
+
+certifi>=2025.1.31
+
+pyobjc-framework-Cocoa>=10; sys_platform == "darwin"
+pyobjc-framework-UniformTypeIdentifiers>=10; sys_platform == "darwin"
+
+Pillow>=11.3,<13
